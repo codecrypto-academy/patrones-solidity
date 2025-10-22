@@ -1,0 +1,80 @@
+Compiling 26 files with Solc 0.8.30
+Solc 0.8.30 finished in 741.69ms
+Compiler run successful!
+Script ran successfully.
+
+== Logs ==
+  ===========================================
+  Deploying All Design Patterns
+  ===========================================
+  Deployer: 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266
+  Balance: 9997 ETH
+  
+  >>> Deploying Security Patterns...
+  - Bank (Checks-Effects-Interactions): 0x04C89607413713Ec9775E14b954286519d836FEf
+  - VaultWithRoles (Access Restriction): 0x4C4a2f8c81640e47606d3fd77B353E87Ba015584
+  - TokenSale (Emergency Stop): 0x21dF544947ba3E8b3c32561399E88B52Dc8b2823
+  - Auction (Withdrawal Pattern): 0x2E2Ed0Cfd3AD2f1d34481277b3204d807Ca2F8c2
+  
+  >>> Deploying Creational Patterns...
+  - TokenFactory (Factory Pattern): 0xD8a5a9b31c3C0232E196d518E89Fd8bF83AcAd43
+  - SingletonFactory (Singleton Pattern): 0xDC11f7E700A4c898AE5CAddB1082cFfa76512aDD
+  
+  >>> Deploying Behavioral Patterns...
+  - CrowdfundingCampaign (State Machine): 0x51A1ceB83B83F1985a81C295d1fF28Afef186E02
+  
+  >>> Deploying Upgradeability Patterns...
+  - ImplementationV1: 0x36b58F5C1969B7b6591D752ea6F5486D069010AB
+  - ImplementationV2: 0x8198f5d8F8CfFE8f9C413d98a0A55aEB8ab9FbB7
+  - UpgradeableProxy (Proxy Pattern): 0x0355B7B8cb128fA5692729Ab3AAa199C1753f726
+  
+  >>> Deploying Advanced Patterns...
+  - Diamond (Diamond Pattern/EIP-2535): 0x202CCe504e04bEd6fC0521238dDf04Bc9E8E15aB
+  - UserManagementFacet: 0xf4B146FbA71F41E0592668ffbF264F1D186b2Ca8
+  - BalanceManagementFacet: 0x172076E0166D1F9Cc711C77Adf8488051744980C
+  - VaultFactory (Clone Pattern/EIP-1167): 0x4EE6eCAD1c2Dae9f525404De8555724e3c35d07B
+  
+  ===========================================
+  Deployment Complete!
+  ===========================================
+  
+  Save these addresses for interaction scripts:
+  
+  BANK_ADDRESS= 0x04C89607413713Ec9775E14b954286519d836FEf
+  VAULT_WITH_ROLES_ADDRESS= 0x4C4a2f8c81640e47606d3fd77B353E87Ba015584
+  TOKEN_SALE_ADDRESS= 0x21dF544947ba3E8b3c32561399E88B52Dc8b2823
+  AUCTION_ADDRESS= 0x2E2Ed0Cfd3AD2f1d34481277b3204d807Ca2F8c2
+  TOKEN_FACTORY_ADDRESS= 0xD8a5a9b31c3C0232E196d518E89Fd8bF83AcAd43
+  SINGLETON_FACTORY_ADDRESS= 0xDC11f7E700A4c898AE5CAddB1082cFfa76512aDD
+  CROWDFUNDING_ADDRESS= 0x51A1ceB83B83F1985a81C295d1fF28Afef186E02
+  IMPL_V1_ADDRESS= 0x36b58F5C1969B7b6591D752ea6F5486D069010AB
+  IMPL_V2_ADDRESS= 0x8198f5d8F8CfFE8f9C413d98a0A55aEB8ab9FbB7
+  PROXY_ADDRESS= 0x0355B7B8cb128fA5692729Ab3AAa199C1753f726
+  DIAMOND_ADDRESS= 0x202CCe504e04bEd6fC0521238dDf04Bc9E8E15aB
+  USER_FACET_ADDRESS= 0xf4B146FbA71F41E0592668ffbF264F1D186b2Ca8
+  BALANCE_FACET_ADDRESS= 0x172076E0166D1F9Cc711C77Adf8488051744980C
+  VAULT_FACTORY_ADDRESS= 0x4EE6eCAD1c2Dae9f525404De8555724e3c35d07B
+
+## Setting up 1 EVM.
+
+==========================
+
+Chain 31337
+
+Estimated gas price: 0.042051881 gwei
+
+Estimated total gas used for script: 17260875
+
+Estimated amount required: 0.000725852261455875 ETH
+
+==========================
+
+
+==========================
+
+ONCHAIN EXECUTION COMPLETE & SUCCESSFUL.
+
+Transactions saved to: /Users/joseviejo/2025/patrones-de-diseño/broadcast/Deploy.s.sol/31337/run-latest.json
+
+Sensitive values saved to: /Users/joseviejo/2025/patrones-de-diseño/cache/Deploy.s.sol/31337/run-latest.json
+
